@@ -1,1 +1,36 @@
-FAZER O EX009 EM FORMA DE SITE
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NACIONALIDADE</title>
+
+    <style>
+        body {
+            font: 400 14px Arial;
+        }
+    </style>
+
+</head>
+<body>
+<h1>Descubra se você é estrangeiro</h1>
+País de origem: <input type="text" name="txtpais" id="txtpais">
+<input type="button" value="Verificar" onclick="confirmar()">
+
+<div id="res"></div>
+
+<script>
+    function confirmar() {
+        const pais = document.querySelector('input#txtpais')
+        const string = pais.value.trim().toLowerCase()
+        res.innerHTML = `<p>Você é</p>`
+
+        if (string === "brasil") {
+            res.innerHTML += `<strong>Brasileiro</strong>`
+        } else {
+            res.innerHTML += '<strong>Estrangeiro</strong>'
+        }
+    }
+</script>
+</body>
+</html>
